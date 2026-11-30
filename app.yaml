@@ -1,8 +1,8 @@
 command:
-  - streamlit
-  - run
-  - app.py
+  - "streamlit"
+  - "run"
+  - "app.py"
 
 env:
-  - name: GENIE_SPACE_ID
-    valueFrom: genie-space
+  - name: "GENIE_SPACE_ID"
+    valueFrom: "genie-space"
